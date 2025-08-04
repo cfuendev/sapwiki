@@ -1,0 +1,8 @@
+{
+  "label": "ABAP Reports",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "The traditional way of cooking up SAP Reports, still relevant in Fiori days"
+  }
+}

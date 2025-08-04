@@ -1,0 +1,8 @@
+{
+  "label": "Selection Screen",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "Ways to control the selection screen of a classic ABAP Report"
+  }
+}

@@ -1,0 +1,66 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #79b6da;
+  --ifm-color-primary-dark: #29784c;
+  --ifm-color-primary-darker: #277148;
+  --ifm-color-primary-darkest: #205d3b;
+  --ifm-color-primary-light: #33925d;
+  --ifm-color-primary-lighter: #359962;
+  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-code-font-size: 95%;
+  --ifm-navbar-background-color: #bfd2e2;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-navbar-link-color: #020203;
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #91c8f7;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-navbar-background-color: #354a5f;
+  --ifm-navbar-link-color: #91c8f7;
+  --ifm-breadcrumb-item-background-active: #344b5f;
+  --ifm-menu-color-background-active: #344b5f;
+  --ifm-menu-color-background-hover: #2f3943;
+}
+
+.navbar__toggle {
+  color: #020203;
+}
+
+[data-theme='dark'].navbar__toggle {
+  color: #91c8f7;
+}
+
+.navbar__link--active {
+  --clr-border: rgba(179, 215, 236, 0.788);
+  color: var(--ifm-navbar-link-hover-color);
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  background-image: linear-gradient(2deg, var(--clr-border), var(--clr-border) 15%, transparent 15%, transparent 85%, var(--clr-border) 85%), linear-gradient(90deg, var(--clr-border), var(--clr-border) 7.5%, transparent 7.5%, transparent 92%, var(--clr-border) 92%), linear-gradient(180deg, var(--clr-border), var(--clr-border) 15%, transparent 15%, transparent 86%, var(--clr-border) 86%), linear-gradient(270deg, var(--clr-border), var(--clr-border) 7.5%, transparent 7.5%, transparent 92%, var(--clr-border) 92%);
+  /* background-size: 1px 100%, 100% 1px, 1px 100%, 100% 1px; */
+  background-size: 2px 100%, 100% 2px, 2px 100%, 100% 2px;
+  background-position: 0 0, 0 0, 100% 0, 0 100%;
+  background-repeat: no-repeat;
+  border-radius: 2px;
+}
+
+[data-theme='dark'] [aria-label="Docs sidebar"] {
+  background-color: #29313a;
+}
+
+[data-theme='dark'] main.docMainContainer_TBSr {
+  background-color: #1c2228;
+}
